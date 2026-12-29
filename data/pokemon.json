@@ -1,0 +1,39 @@
+
+[
+    {
+        "id": 1,
+        "nama": "Pikachu",
+        "level": 1,
+        "hp": 100,
+        "attack": 50,
+        "defense": 20,
+        "speed": 90
+    },
+    {
+        "id": 2,
+        "nama": "Charmander",
+        "level": 1,
+        "hp": 100,
+        "attack": 45,
+        "defense": 25,
+        "speed": 65
+    },
+    {
+        "id": 3,
+        "nama": "Squirtle",
+        "level": 1,
+        "hp": 110,
+        "attack": 40,
+        "defense": 50,
+        "speed": 43
+    },
+    {
+        "id": 4,
+        "nama": "Bulbasaur",
+        "level": 1,
+        "hp": 105,
+        "attack": 48,
+        "defense": 40,
+        "speed": 45
+    }
+]
