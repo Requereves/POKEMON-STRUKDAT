@@ -4,9 +4,8 @@ from queue import Queue
 from evolution import EvolutionTree
 
 
-# =====================================
 # LOAD DATA
-# =====================================
+
 
 daftarPokemon = loadPokemon()
 
@@ -14,9 +13,9 @@ evolution = EvolutionTree()
 evolution.loadEvolution()
 
 
-# =====================================
+
 # PILIH POKEMON
-# =====================================
+
 
 def tampilkanPokemon():
     print("\n========== DAFTAR POKEMON ==========")
@@ -51,9 +50,8 @@ def pilihPokemon():
     return None
 
 
-# =====================================
 # SISTEM DAMAGE
-# =====================================
+
 
 def hitungDamage(attacker, defender):
     damage = attacker.attack - (defender.defense // 2)
@@ -83,9 +81,8 @@ def serang(attacker, defender):
     )
 
 
-# =====================================
 # STATUS BATTLE
-# =====================================
+
 
 def tampilkanStatus(player, enemy):
     print("\n========== BATTLE STATUS ==========")
@@ -108,10 +105,8 @@ def tampilkanStatus(player, enemy):
 
     print("===================================")
 
-
-# =====================================
 # SISTEM BATTLE
-# =====================================
+
 
 def mulaiBattle(player, enemy):
 
@@ -186,11 +181,7 @@ def mulaiBattle(player, enemy):
     player.hp = player.maxHp
     enemy.hp = enemy.maxHp
 
-
-# =====================================
 # MENU EVOLUTION
-# =====================================
-
 def menuEvolution():
     print("\n========== EVOLUTION TREE ==========")
 
@@ -200,10 +191,6 @@ def menuEvolution():
 
     evolution.tampilkanJalur(nama)
 
-
-# =====================================
-# MENU UTAMA
-# =====================================
 
 def menuUtama():
 
@@ -254,8 +241,5 @@ def menuUtama():
             print("Pilihan tidak valid!")
 
 
-# =====================================
-# RUN PROGRAM
-# =====================================
 
 menuUtama()

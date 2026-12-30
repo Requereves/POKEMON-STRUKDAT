@@ -1,0 +1,5 @@
+[
+    { "nama": "Squirtle", "evolusi": ["Wartortle"] },
+    { "nama": "Wartortle", "evolusi": ["Blastoise"] },
+    { "nama": "Blastoise", "evolusi": [] }
+]
